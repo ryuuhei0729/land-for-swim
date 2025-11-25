@@ -1,0 +1,31 @@
+{
+  "common": {
+    "appName": "Land for Swim",
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done"
+  },
+  "navigation": {
+    "input": "Input",
+    "calendar": "Calendar",
+    "report": "Report",
+    "timeline": "Timeline",
+    "menu": "Menu"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "notifications": "Notifications"
+  }
+}
+

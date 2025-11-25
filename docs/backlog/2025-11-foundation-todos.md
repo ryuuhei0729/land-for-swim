@@ -19,10 +19,10 @@
 - [x] 共通レイアウト（背景、フォント、SafeArea）を整備
 
 ## 2. i18n基盤
-- [ ] i18nライブラリ選定（例: `next-intl` or `react-i18next` for RN）
-- [ ] 辞書ファイル雛形（`locales/ja.json`, `locales/en.json`）
-- [ ] OSロケール検出→初期言語切替処理
-- [ ] `App`/`Layout`レベルで翻訳コンテキストを注入
+- [x] i18nライブラリ選定（例: `next-intl` or `react-i18next` for RN）
+- [x] 辞書ファイル雛形（`messages/ja.json`, `messages/en.json`）
+- [x] OSロケール検出→初期言語切替処理
+- [x] `App`/`Layout`レベルで翻訳コンテキストを注入
 
 ## 3. ナビゲーション骨組み
 - [ ] Bottom Tab（入力/カレンダー/レポート/タイムライン/メニュー）をモック実装
