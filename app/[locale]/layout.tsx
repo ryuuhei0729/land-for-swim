@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { routing } from '@/i18n.config';
 import { Geist, Geist_Mono } from "next/font/google";
 import "../globals.css";
+import BottomTabNavigation from './components/BottomTabNavigation';
 
 // フォント設定
 const geistSans = Geist({
@@ -50,6 +51,7 @@ export default async function LocaleLayout({
       >
         <NextIntlClientProvider messages={messages}>
           {children}
+          <BottomTabNavigation />
         </NextIntlClientProvider>
       </body>
     </html>
