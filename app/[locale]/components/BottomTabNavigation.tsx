@@ -31,14 +31,14 @@ export default function BottomTabNavigation() {
               href={fullPath}
               className={`relative flex flex-col items-center justify-center flex-1 h-full transition-colors ${
                 isActive
-                  ? 'text-(--navy-slate)'
-                  : 'text-(--silver-gray)'
+                  ? 'text-navy-slate'
+                  : 'text-silver-gray'
               }`}
             >
               <span className="text-2xl mb-1">{tab.icon}</span>
               <span className="text-xs font-medium">{t(tab.key)}</span>
               {isActive && (
-                <div className="absolute bottom-0 left-0 right-0 h-1 bg-(--mustard-gold) rounded-t-full" />
+                <div className="absolute bottom-0 left-0 right-0 h-1 bg-mustard-gold rounded-t-full" />
               )}
             </Link>
           );
